@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+  background: linear-gradient(135deg, #fdfbfb, #f3e7ff);
+}
+p{
+  font-size: 18px;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: white;   
+  z-index: 1000;      
+  padding: 10px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); 
+}
+#title{
+    text-align: center;
+    color: rgb(159, 86, 159);
+    
+}
+.resume{
+    padding: 20px;
+}
+header {
+  text-align: center;
+}
+.link {
+  display: flex;
+  justify-content: center;
+  gap: 20px;  
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.link i {
+  transition: transform 0.3s ease;
+}
+.link p:hover i {
+  transform: scale(1.2) rotate(5deg);
+}
+.sub-link{
+  text-decoration: none;
+  color: black;
+}
+.about_info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.pic img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;  
+  border: 4px solid rgb(159, 86, 159);
+  margin-top: 20px;
+  margin-right: 40px;
+}
+
+.heading{
+  color:rgb(159, 86, 159); 
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+.heading i {
+  margin-right: 8px;
+  color: rgb(159, 86, 159);
+}
+
+.eduInfo{
+  display: flex;
+  gap: 20px;  
+  margin-top: 10px;
+}
+#footer{
+  text-align: center;
+  font-size: 15px;
+}
+
+.Info section {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Info section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.fa-html5 {
+  color: #e34f26;
+  font-size: 45px;
+}
+
+.fa-css3-alt {
+  color: #1572b6;
+  font-size: 45px;
+}
+
+.fa-js {
+  color: #f7df1e;
+  font-size: 45px;
+}
+
+.fa-react {
+  color: #61dafb;
+  font-size: 45px;
+}
+
+.fa-node {
+  color: #68a063;
+  font-size: 45px;
+}
+
+.fa-database {
+  color: #6c4ce3;
+  font-size: 45px;
+}
+#footer{
+  margin-top: 10px;
+  font-size: 18px;
+  background: #f5f5f5;
+}
+.fa-heart{
+  color: red;
+}
