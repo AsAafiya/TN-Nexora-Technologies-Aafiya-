@@ -1,0 +1,44 @@
+body {
+  background: linear-gradient(135deg, #fdfbfb, #f3e7ff);
+}
+.heading {
+  color: rgb(159, 86, 159);
+  margin-bottom: 30px;
+  margin-top: 50px;
+  font-size: 30px;
+  text-align: center;
+}
+
+.eduInfo {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  text-align: center;
+}
+
+.eduInfo > div {
+  width: 70%;
+  background: white;
+  padding: 25px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.eduInfo > div:hover {
+  transform: translateY(-6px);
+}
+
+.eduInfo h4 {
+  color: rgb(159, 86, 159);
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.eduInfo p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #555;
+}

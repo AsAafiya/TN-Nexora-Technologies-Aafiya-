@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="icon">
+        <h2 class="logo">
+          <i class="fa-solid fa-graduation-cap"></i> Portfolio
+        </h2>
+      </div>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="education.html">EDUCATION</a></li>
+        <li><a href="skills.html">SKILLS</a></li>
+        <li><a href="project.html">PROJECTS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </div>
+
+     
+    <div class="Info">
+      <section id="about">
+        <div class="about_info">
+          <div>
+            <h4 id="title">Full Stack Developer</h4>
+            <p id="title-info">
+              Motivated and detail-oriented B. Tech (CSE) final-year student
+              with strong skills in web designing and full- stack development
+              (MERN Stack). Passionate about building responsive, user-friendly,
+              and dynamic web applications. Adept at both frontend technologies
+              and eager to deepen expertise in backend processes to deliver
+              complete end-to-end solutions. Demonstrated ability through
+              projects inspired by real-world platforms like Airbnb.
+            </p>
+          </div>
+          <div class="pic">
+            <img src="images/profile.jpeg" alt="Aafiya Shaikh" />
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <section class="footer">
+        <div class="footer-container">
+          <div class="footer-box">
+            <h1>
+              <i id="name-logo" class="fa-solid fa-graduation-cap"></i>Portfolio
+            </h1>
+            <p>
+              Feel Free to Follow me On my Social<br />Media Handlers At The<br />Links
+              Are Given Below.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-square-linkedin"></i></a>
+              <a href="#"><i class="fa-brands fa-square-github"></i></a>
+              <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-square-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="footer-box">
+            <h1>Contact-Info</h1>
+            <a href="#" class="links"
+              ><i class="fa fa-phone"></i>&nbsp;&nbsp;+91 2345672349
+            </a>
+            <a href="#" class="links"
+              ><i class="fa fa-phone"></i>&nbsp;&nbsp;+91 9404898410
+            </a>
+            <a href="#" class="links"
+              ><i class="fa fa-envelope"></i>&nbsp;&nbsp;sk2025@gmail.com</a
+            >
+            <a href="#" class="links"
+              ><i class="fa fa-map-marker"></i>&nbsp;&nbsp;Latur, India
+              413512</a
+            >
+          </div>
+          <div class="footer-box">
+            <h1>Quick Links</h1>
+            <a href="#" class="links"
+              ><i class="fa fa-arrow-right"></i>&nbsp;&nbsp;Home</a
+            >
+            <a href="#" class="links"
+              ><i class="fa fa-arrow-right"></i>&nbsp;&nbsp;Education</a
+            >
+            <a href="#" class="links"
+              ><i class="fa fa-arrow-right"></i>&nbsp;&nbsp;Skills</a
+            >
+            <a href="#" class="links"
+              ><i class="fa fa-arrow-right"></i>&nbsp;&nbsp;Projects</a
+            >
+            <a href="#" class="links"
+              ><i class="fa fa-arrow-right"></i>&nbsp;&nbsp;Contact</a
+            >
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <script type="module">
+      // Import the functions you need from the SDKs you need
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-app.js";
+      import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-analytics.js";
+      // TODO: Add SDKs for Firebase products that you want to use
+      // https://firebase.google.com/docs/web/setup#available-libraries
+
+      // Your web app's Firebase configuration
+      // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+      const firebaseConfig = {
+        apiKey: "AIzaSyAIST-L9_YedPj9BFykTyBXAH4GTPiXSws",
+        authDomain: "portfolio-f88da.firebaseapp.com",
+        projectId: "portfolio-f88da",
+        storageBucket: "portfolio-f88da.firebasestorage.app",
+        messagingSenderId: "799337144751",
+        appId: "1:799337144751:web:577e18dac03b2813544f5a",
+        measurementId: "G-FCCFG6SWEH",
+      };
+
+      // Initialize Firebase
+      const app = initializeApp(firebaseConfig);
+      const analytics = getAnalytics(app);
+    </script>
+  </body>
+</html>
